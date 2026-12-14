@@ -10,6 +10,7 @@
   "/on/demandware.store/Sites-ChromeHearts-Site/en_US/Search-Show?cgid=soap-n-water",
   "/scarf",
   "/scents",
+  "/silichrome",
   "/slippers",
   "/socks",
   "/sports-mesh",
@@ -279,6 +280,22 @@
    "soldout": false,
    "url": "https://www.chromehearts.com/scents/33-scented-candle-100g/172571CRYXXX274.html",
    "_cat": "/scents"
+  },
+  "175364RA7XXX445": {
+   "name": "CH CROSS PENDANT",
+   "price": "200.00",
+   "category": "Silichrome",
+   "soldout": false,
+   "url": "https://www.chromehearts.com/silichrome",
+   "_cat": "/silichrome"
+  },
+  "216257RA7XXX445": {
+   "name": "BS FLEUR PENDANT",
+   "price": "200.00",
+   "category": "Silichrome",
+   "soldout": false,
+   "url": "https://www.chromehearts.com/silichrome",
+   "_cat": "/silichrome"
   },
   "176354XXXXXX349": {
    "name": "CH LOGO SOCKS",
