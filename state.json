@@ -1,5 +1,5 @@
 {
- "checked_date": "2026-12-15",
+ "checked_date": "2026-12-16",
  "categories": [
   "/baccarat",
   "/boxers-leggings",
@@ -161,14 +161,6 @@
    "url": "https://www.chromehearts.com/intimates/lace-teddy/201585AFWXXX030.html",
    "_cat": "/intimates"
   },
-  "202334AFWXXX030": {
-   "name": "LACE UNDERWIRE BRA",
-   "price": "385.00",
-   "category": "INTIMATES",
-   "soldout": false,
-   "url": "https://www.chromehearts.com/intimates/lace-underwire-bra/202334AFWXXX030.html",
-   "_cat": "/intimates"
-  },
   "201583AFWXXX033": {
    "name": "LACE HIGH-WAISTED BRIEF",
    "price": "385.00",
@@ -280,22 +272,6 @@
    "soldout": false,
    "url": "https://www.chromehearts.com/scents/33-scented-candle-100g/172571CRYXXX274.html",
    "_cat": "/scents"
-  },
-  "216257RA7XXX445": {
-   "name": "BS FLEUR PENDANT",
-   "price": "200.00",
-   "category": "Silichrome",
-   "soldout": false,
-   "url": "https://www.chromehearts.com/silichrome",
-   "_cat": "/silichrome"
-  },
-  "175364RA7XXX445": {
-   "name": "CH CROSS PENDANT",
-   "price": "200.00",
-   "category": "Silichrome",
-   "soldout": false,
-   "url": "https://www.chromehearts.com/silichrome",
-   "_cat": "/silichrome"
   },
   "176354XXXXXX349": {
    "name": "CH LOGO SOCKS",
